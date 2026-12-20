@@ -1,4 +1,3 @@
-# sql-practice
 # SQL Practice
 
 SQL queries from SQLBolt and Kaggle, plus my own small projects.
